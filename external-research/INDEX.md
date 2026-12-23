@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check only: no Death Stranding VR mod with tracked hands found. Nothing new.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty. **NEW: scubasteve2365's Death Stranding VR** (Director's Cut, MIT, v1.1 of 2026-12-22): both eyes from the same moment, DLSS in both, first or third person, gamepad, **no motion controls**. One topic (its cheaper second eye and a memory limit it hit) and a watch-list drop; this project was already parked.
+
+_Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check only: no Death Stranding VR mod with tracked hands found. Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; watch check only: no Director's Cut VR mod beyond the old vorpX work-in-progress and fan demos; the Minecraft passthrough mod has no commits since 2026-10-05. Nothing new._
 
@@ -26,5 +28,6 @@ write-up in `topics/`. Status tags:
 
 | Date | Topic | Status | Why it matters |
 | --- | --- | --- | --- |
+| 2026-12-23 | [scubasteve2365's Death Stranding VR: both eyes from one moment, a cheaper rebuilt eye, and a memory limit two eyes run into](topics/2026-12-23-scubasteve2365-death-stranding-vr-both-eyes-one-moment.md) | 🆕 | Somebody else's released mod for our exact game version; no hands or body, which is the reason ours exists. Two technical lessons that carry over to any Direct3D 12 game. |
 | 2026-10-04 | [A Minecraft passthrough mod maps Death Stranding's camera on our exact build, and finds a first-person switch](topics/2026-10-04-minecraft-in-ds-maps-the-camera-on-our-exact-build.md) | 🆕 | Same `ds.exe` (linked 2024-01-28): camera node path and field offsets, axis conventions, FOV 45.75° vertical, the game's own first-person switch (`SetEnableForceSubjectiveCameraMode`), and the FOV-flicker trap. Bridger (original-release build only) and Cauldron read Decima types by name. |
 | 2026-09-17 | [Luke Ross's RealVR already runs Death Stranding Director's Cut; Decima Workshop and camera tools exist](topics/2026-09-17-realvr-supports-directors-cut-and-decima-tools.md) | 🆕 | Working VR prior art exists, and it only covers the Director's Cut |

@@ -20,3 +20,7 @@ are not, or you are a rights holder who wants something corrected or removed, op
 - **suidvandiewereld**, Bridger — https://github.com/suidvandiewereld/BRIDGER
 - **cauldronloader**, Cauldron (GPL-3.0) and eleuthia — https://github.com/cauldronloader/cauldron · https://github.com/cauldronloader/eleuthia
 - **ShadelessFox**, decima-workshop — https://github.com/ShadelessFox/decima-workshop
+
+## Sources (2026-12-23)
+
+- **scubasteve2365**, DeathStrandingVR (README, settings, releases v1.0 and v1.1): https://github.com/scubasteve2365/DeathStrandingVR
