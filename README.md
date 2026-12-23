@@ -1,5 +1,11 @@
 # death-stranding-vr
 
+> ### ⏸️ Paused (2026-11-04)
+>
+> **Paused for now**, so that a few other games get all the time.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Death Stranding Director's Cut** (2022), a flat-to-VR modding project. Started 2026-09-13.
 
 | Folder | What lives here |
